@@ -1,0 +1,54 @@
+.nav-pills {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    margin: 0;
+    padding: 4px;
+    list-style: none;
+    background: #1d4778;
+    display: flex;
+    justify-content: center;
+    height: 60px;
+}
+
+.nav-pills .nav-link {
+    display: block;
+    padding: 8px 14px;
+    color: #adb5bd;
+    text-decoration: none;
+}
+
+.nav-pills .nav-link.active {
+    color: white;
+    background: #2182dd;
+}
+
+.nav-pills .nav-link.disabled {
+    color: #596168;
+}
+
+.padding {
+    padding-left: 10%
+}
+.title1 { 
+    color: #000000; 
+    font-weight: bold;
+    padding-left: 10%;
+}
+.title2 {
+    color: #ff0000;
+    font-weight: bold;
+}
+
+.btn-seemywork {
+    background-color: #72232d;
+    border-color: #3b1219;
+    border-radius: 10px;
+    border-width: 2px;
+    color: #ffffff;
+}
+
+.btn-seemywork:hover {
+    background-color: #3b1219;
+    color: #ffffff;
+}
