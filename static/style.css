@@ -27,7 +27,7 @@ body {
 
 .nav-pills .nav-link.active {
     color: #000000;
-    background: #2182dd;
+    background: #0090ff;
 }
 
 .text {
@@ -42,7 +42,7 @@ body {
     top: 10%;
 }
 .title2 {
-    color: #ff0000;
+    color: #e5484d;
     font-weight: bold;
 }
 .title3 {
@@ -51,17 +51,36 @@ body {
 }
 
 .btn-seemywork {
-    background-color: #72232d;
-    border-color: #3b1219;
-    border-radius: 10px;
-    border-width: 2px;
-    color: #ffffff;
-    margin-left: 30%;
+  position: relative;
+  padding: 14px 32px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #ffffff;
+  background: linear-gradient(135deg, #e5484d, #0090ff);
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  box-shadow: 0 6px 0 #2b1935, 0 10px 20px rgba(0, 0, 0, 0.2);
+  margin-left: 20%;
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), 
+              box-shadow 0.3s ease;
 }
-
 .btn-seemywork:hover {
-    background-color: #3b1219;
-    color: #ffffff;
+  color: #f2f2f2;
+  transform: translateY(-5px) scale(1.05) rotate(-1.5deg);
+  background: linear-gradient(135deg, #671f28, #0e4579);
+  box-shadow: 0 11px 0 #2b1935, 0 16px 25px #636363;
+}
+.btn-seemywork:active {
+  transform: translateY(2px) scale(0.98);
+  box-shadow: 0 3px 0 #2b1935, 0 5px 10px rgba(0, 0, 0, 0.2);
+}
+.btn-seemywork:hover::before {
+  left: 150%;
 }
 
-
+.aboutme {
+    padding-top: 400px;
+    text-align: center;
+    color: #ffffff;
+}
