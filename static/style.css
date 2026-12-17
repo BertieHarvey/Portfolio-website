@@ -1,3 +1,10 @@
+body {
+  background-color: #1a1a1a;
+}
+
+.page-content {
+    padding-top: 300px
+}
 .nav-pills {
     display: inline-flex;
     align-items: center;
@@ -5,7 +12,7 @@
     margin: 0;
     padding: 4px;
     list-style: none;
-    background: #1d4778;
+    background: #3a3a3a;
     display: flex;
     justify-content: center;
     height: 60px;
@@ -14,30 +21,33 @@
 .nav-pills .nav-link {
     display: block;
     padding: 8px 14px;
-    color: #adb5bd;
+    color: #ffffff;
     text-decoration: none;
 }
 
 .nav-pills .nav-link.active {
-    color: white;
+    color: #000000;
     background: #2182dd;
 }
 
-.nav-pills .nav-link.disabled {
-    color: #596168;
+.text {
+    padding-left: 20%;
+    color: #ffffff;
 }
 
-.padding {
-    padding-left: 10%
-}
 .title1 { 
-    color: #000000; 
+    color: #ffffff; 
     font-weight: bold;
-    padding-left: 10%;
+    padding-left: 40%;
+    top: 10%;
 }
 .title2 {
     color: #ff0000;
     font-weight: bold;
+}
+.title3 {
+    color: #ffffff;
+    font-weight: bolder;
 }
 
 .btn-seemywork {
@@ -46,9 +56,12 @@
     border-radius: 10px;
     border-width: 2px;
     color: #ffffff;
+    margin-left: 30%;
 }
 
 .btn-seemywork:hover {
     background-color: #3b1219;
     color: #ffffff;
 }
+
+
